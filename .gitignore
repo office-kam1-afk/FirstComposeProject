@@ -13,3 +13,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Служебные дампы проекта
+project_dump.txt
+project_dump*.txt
+*_dump.txt
