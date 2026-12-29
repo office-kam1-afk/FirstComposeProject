@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FirstComposeProject</string>
+
+
+    <string name="phone">Телефон</string>
+    <string name="address">Адрес</string>
+    <string name="email">E-mail</string>
+
+
+    <string name="contact_photo">Фотография контакта</string>
+    <string name="contact_initials">Инициалы контакта</string>
+    <string name="favorite_contact">Избранный контакт</string>
+
+
+    <string name="no_data">---</string>
+</resources>
